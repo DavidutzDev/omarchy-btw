@@ -2,7 +2,7 @@
 set -euo pipefail
 
 DOTFILES="$OMARCHY_BTW/dotfiles"
-REPO_URL="https://github.com/DavidutzDev/dotfiles"
+REPO_URL="https://github.com/Davidutz19/dotfiles"
 REPO_NAME="dotfiles"
 
 echo "[dotfiles] Checking if stow is installed"
